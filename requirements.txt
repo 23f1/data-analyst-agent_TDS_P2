@@ -1,23 +1,13 @@
-# Web Framework and Server
 fastapi
 uvicorn
-
-# Environment Variables
 python-dotenv
-
-# Google Generative AI SDK
 google-generativeai
-
-# Core Data Analysis Libraries
 pandas
 requests
 beautifulsoup4
-lxml # A faster parser for BeautifulSoup
-
-# Plotting Libraries
+lxml
 matplotlib
 seaborn
-
-# Database and Parquet Support
 duckdb
 pyarrow
+python-multipart
